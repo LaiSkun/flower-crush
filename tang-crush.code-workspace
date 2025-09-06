@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../Desktop/private project/tang-crush"
+		},
+		{
+			"path": "../tang-crush-main"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "flowers-for-someone-main"
+	}
+}
