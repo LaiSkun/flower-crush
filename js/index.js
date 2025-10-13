@@ -1,5 +1,5 @@
 const title = document.querySelector('.title')
-const text = `Tặng 1 bông hoa cho đoá hoa đẹp nhất`.split('')
+const text = `Tặng 1 bông hoa cho đoá hoa đẹp nhất tên Phương`.split('')
 
 // Create container for better responsive layout
 title.style.display = 'flex'
